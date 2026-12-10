@@ -17,4 +17,4 @@ Here is how I think a technology enterprise evolves when agents join the team: w
 
 I am a product person. This is a point of view on value, not a technical specification; engineering partners would sharpen it.
 
-[Read the full point of view](https://pdproductlab26.github.io/) · [Substack](https://pdproductlab26.substack.com)
+[Read the full point of view](https://pdproductlab26.github.io/)
