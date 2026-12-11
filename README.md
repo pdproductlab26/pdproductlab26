@@ -1,4 +1,3 @@
-# Pinak
 
 **The future is agentic platforms, not just agents.**
 
